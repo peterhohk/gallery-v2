@@ -126,6 +126,10 @@ onMounted(() => {
           :class="{ 'lightbox__artwork-info--expanded': isInfoExpanded }"
         >
           <h3 class="lightbox__artwork-title">{{ artwork.title }}</h3>
+          <p v-if="artwork.isFeatured">
+            <img src="@/assets/img/feature-badge.svg" alt="" class="lightbox__artwork-info-feature-badge">
+            Featured artwork
+          </p>
           <p><RiHashtag /> {{ artwork.orderNumber }}/{{ artworks.length }}</p>
           <p><RiCalendarLine /> {{ artwork.date }}</p>
           <p><RiHistoryLine /> {{ howLongAgo(new Date(artwork.date)) }}</p>
@@ -267,6 +271,11 @@ onMounted(() => {
   font-size: 1.25rem;
   font-weight: normal;
   line-height: 1;
+}
+.lightbox__artwork-info-feature-badge {
+  display: inline;
+  width: 1em;
+  vertical-align: middle;
 }
 .lightbox__button-wrapper {
   position: relative;

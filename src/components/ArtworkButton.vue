@@ -42,7 +42,7 @@ function openOriginal(): void {
         <span class="artwork-button__feature-text">Featured</span>
       </div>
       <div class="artwork-button__feature-badge-glow"></div>
-      <img src="@/assets/img/feature-badge.svg" alt="Featured artwork" class="artwork-button__feature-badge">
+      <img src="@/assets/img/feature-badge.svg" alt="" class="artwork-button__feature-badge">
     </div>
   </button>
 </template>
