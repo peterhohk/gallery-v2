@@ -104,7 +104,7 @@
   {"id": "20221219", "date": "2022-12-19", "title": "Now is not the time for Autumn Outfits", "caption": "Am I late?", "characters": ["ada", "celia"], "category": "outfit-scw-autumn", "isFeatured": false},
   {"id": "20221226", "date": "2022-12-26", "title": "Seasons aren't real", "caption": "By all definitions of seasons, it's winter right now.", "characters": ["bella", "davina"], "category": "outfit-scw-autumn", "isFeatured": false},
   {"id": "20230131", "date": "2023-01-31", "title": "Hot Chocolate", "caption": "Warms your body, warms your soul.", "characters": ["bella", "davina"], "category": "un", "isFeatured": false},
-  {"id": "20230228", "date": "2023-02-28", "title": "School Bag", "caption": "Should've been included in the Viridis Attire Overhaul. Oh well.", "characters": ["ada", "bella"], "category": "un", "isFeatured": false},
+  {"id": "20230228", "date": "2023-02-28", "title": "School Bag", "caption": "Should've been included in the Viridis Attire Overhaul. Oh well.", "characters": ["ada", "bella"], "category": "outfit-vu", "isFeatured": false},
   {"id": "20230320", "date": "2023-03-20", "title": "Pristine Purity", "caption": "After all these years, my shading is still a mess.", "characters": ["ada", "bella", "celia", "davina"], "category": "outfit-tcw", "isFeatured": true},
   {"id": "20230426", "date": "2023-04-26", "title": "Cabbage Neo", "caption": "Had to throw the old one out, it'd gotten mouldy.", "characters": ["davina"], "category": "un", "isFeatured": false},
   {"id": "20230523", "date": "2023-05-23", "title": "Wistful", "caption": "There's no deep meaning or anything, I just thought this was a neat pose to draw.", "characters": ["bella"], "category": "un", "isFeatured": false},
