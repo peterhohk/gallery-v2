@@ -147,7 +147,7 @@ onMounted(() => {
           <RiArrowLeftSLine />
         </button>
         <span class="lightbox__button-label lightbox__button-label--prev" aria-hidden="true">
-          Newer Artwork (Left)
+          Newer Artwork <kbd>Left</kbd>
         </span>
       </div>
       <div v-if="lightboxArtworks.length > 1" class="lightbox__button-wrapper lightbox__button-wrapper--next">
@@ -160,7 +160,7 @@ onMounted(() => {
           <RiArrowRightSLine />
         </button>
         <span class="lightbox__button-label lightbox__button-label--next" aria-hidden="true">
-          Older Artwork (Right)
+          Older Artwork <kbd>Right</kbd>
         </span>
       </div>
       <div class="lightbox__button-wrapper lightbox__button-wrapper--info">
@@ -173,7 +173,7 @@ onMounted(() => {
           <RiFileInfoLine />
         </button>
         <span class="lightbox__button-label lightbox__button-label--info" aria-hidden="true">
-          Artwork Info (I)
+          Artwork Info <kbd>I</kbd>
         </span>
       </div>
       <div class="lightbox__button-wrapper lightbox__button-wrapper--orig">
@@ -186,7 +186,7 @@ onMounted(() => {
           <RiExpandDiagonalLine />
         </button>
         <span class="lightbox__button-label lightbox__button-label--orig" aria-hidden="true">
-          Open Original (O)
+          Open Original <kbd>O</kbd>
         </span>
       </div>
       <div class="lightbox__button-wrapper lightbox__button-wrapper--close">
@@ -199,7 +199,7 @@ onMounted(() => {
           <RiCloseLine />
         </button>
         <span class="lightbox__button-label lightbox__button-label--close" aria-hidden="true">
-          Close Lightbox (Esc)
+          Close Lightbox <kbd>Esc</kbd>
         </span>
       </div>
     </div>

@@ -140,6 +140,13 @@ hr {
   border-top: 0.0625rem dotted;
   color: inherit;
 }
+kbd {
+  padding: 0.125em 0.25rem;
+  border: 0.0625rem solid;
+  border-radius: 0.125rem;
+  font-family: inherit;
+  font-size: 0.75em;
+}
 input[type="radio"], input[type="checkbox"] {
   accent-color: var(--green-700);
 }
