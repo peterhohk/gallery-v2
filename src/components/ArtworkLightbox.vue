@@ -55,7 +55,6 @@ function openOriginal(): void {
   }
 }
 function handleMousedown(event: MouseEvent): void {
-  if (event.button !== 0) return;
   const eventTarget = event.target as HTMLElement;
   if (eventTarget.matches(".lightbox__content, .lightbox__artwork-figure")) {
     emit("close");
@@ -106,7 +105,7 @@ onMounted(() => {
   <dialog
     ref="lightbox"
     class="lightbox modal-fade-both"
-    @mousedown="handleMousedown"
+    @mousedown.left="handleMousedown"
     @close="emit('close')"
   >
     <div class="lightbox__content">
