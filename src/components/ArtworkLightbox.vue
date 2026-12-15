@@ -55,6 +55,7 @@ function openOriginal(): void {
   }
 }
 function handleMousedown(event: MouseEvent): void {
+  if (event.button !== 0) return;
   const eventTarget = event.target as HTMLElement;
   if (eventTarget.matches(".lightbox__content, .lightbox__artwork-figure")) {
     emit("close");
