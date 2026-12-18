@@ -21,6 +21,7 @@ export type ArtworkCategory =
   | "outfit-s"
   | "outfit-u"
   | "outfit-v"
+  | "mod"
   | "chibi"
   | "pocky"
   | "un";

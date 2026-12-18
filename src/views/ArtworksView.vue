@@ -137,6 +137,7 @@ onDeactivated(() => {
                 <option value="outfit-v">Variety</option>
               </optgroup>
               <optgroup label="Other">
+                <option value="mod">Design Modification</option>
                 <option value="chibi">Chibi Batch</option>
                 <option value="pocky">Pocky Day</option>
                 <option value="un">Uncategorised</option>
